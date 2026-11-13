@@ -1,19 +1,27 @@
 <div align="center">
 
-# Luiz Blum
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Luiz%20Blum&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
 
 **Machine Learning Systems & Backend Engineer**
 
 Computer Engineering (Systems Programming) + Computer Science minor at UC Santa Cruz<br>
 Graduating March 2027 · Seeking full-time roles starting March 2027
 
-[Portfolio](https://luizblum.com) · [LinkedIn](https://linkedin.com/in/luizcauet) · [Resume](https://luizblum.com/assets/Luiz%20Cauet%20Castilla%20Ruy%20Blum%20Resume%202027.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-luizblum.com-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://luizblum.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-luizcauet-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luizcauet)
+[![Resume](https://img.shields.io/badge/Resume-PDF-16A34A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://luizblum.com/assets/Luiz%20Cauet%20Castilla%20Ruy%20Blum%20Resume%202027.pdf)
 
 </div>
 
 I build machine learning pipelines and the backend systems around them: data collection, model evaluation, retrieval, inference, APIs, and product integration. I am authorized to work in the United States, European Union, and Brazil.
 
-## Selected work
+<div align="center">
+
+[![Core tools](https://skillicons.dev/icons?i=py,cpp,c,ts,pytorch,tensorflow,fastapi,postgres,docker,linux,git,godot&perline=12)](https://skillicons.dev)
+
+</div>
+
+## 🧠 Selected work
 
 ### [The Audition — learned guitar-performance evaluation](https://luizblum.com/#project/audition)
 
@@ -43,23 +51,29 @@ Compact TensorFlow/Keras facial-expression classifier with OpenCV webcam inferen
 
 **Python · TensorFlow · OpenCV · real-time inference · controlled experiments**
 
-## Systems and backend work
+## ⚙️ Systems and backend work
 
 - **[Slug Collective](https://github.com/LuizCauet/slug-collective)** — Deployed community and event-grouping platform using Cloudflare Workers, D1/SQLite, and Discord OAuth. Includes explicit recommendation and grouping logic plus 118 automated tests.
 - **[HTTP/1.1 Server](https://github.com/LuizCauet/HTTP-1.1-Server)** — Concurrent file server written in C with socket programming, GET/PUT handling, a bounded worker pool, per-file reader/writer locks, and serialized audit logging.
 - **[SmartQueue](https://github.com/LuizCauet/smart-queue)** — Adaptive Spotify queue with weighted sampling, persistent preference state, Supabase authentication, PostgreSQL row-level security, and Spotify playback integration.
 - **[Procedural generation research](https://github.com/LuizCauet/Wave-Function-Collapse)** — Wave Function Collapse, Z3 constraint solving, and grid-based content-generation prototypes developed with the Augmented Design Lab.
 
-## Experience
+## 💼 Experience
 
 - **Lead AI & Software Engineer, The Audition** — Sep 2025–present
 - **AI & Robotics Instructor, Integem** — Jun–Jul 2026
 - **Research Participant, Augmented Design Lab** — Jan–Mar 2026
 - **Founder & President, The Slug Collective** — Dec 2024–present
 
-## Tools
+## 🛠️ Tools
 
 **Languages:** Python, C, C++, TypeScript, Java<br>
 **ML:** PyTorch, TensorFlow, CUDA, NumPy, SciPy, OpenCV<br>
 **Backend:** FastAPI, PostgreSQL, Supabase, Cloudflare Workers, Docker<br>
 **Systems:** Linux, sockets, concurrency, Git
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer)
+
+</div>
