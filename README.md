@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Luiz%20Blum&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=170&section=header&text=Luiz%20Blum&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
 
 **Machine Learning Systems & Backend Engineer**
 
@@ -74,6 +74,6 @@ Compact TensorFlow/Keras facial-expression classifier with OpenCV webcam inferen
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=110&section=footer)
 
 </div>
