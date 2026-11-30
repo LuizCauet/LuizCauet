@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=170&section=header&text=Luiz%20Blum&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36)
 
-**Machine Learning Systems & Backend Engineer**
+**Software Engineer**
 
 Computer Engineering (Systems Programming) + Computer Science minor at UC Santa Cruz<br>
 Graduating March 2027 · Seeking full-time roles starting March 2027
